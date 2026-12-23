@@ -14,14 +14,47 @@ My current areas of focus are **full-stack architecture, game engineering, and p
 
 **Infra & Testing:** Cloudflare Workers, GitHub Pages, Vitest
 
+## Playable games showcase
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://hardwood-coach.pachinko-defense.workers.dev">
+        <img src="./assets/hardwood-coach.jpg" alt="Hardwood Coach" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/hardwood-coach">Hardwood Coach</a></strong> · <a href="https://hardwood-coach.pachinko-defense.workers.dev">Play</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://professor-fc.pages.dev">
+        <img src="./assets/professor-fc.jpg" alt="Professor FC" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/professor-fc">Professor FC</a></strong> · <a href="https://professor-fc.pages.dev">Play</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://operacao-rasante.pachinko-defense.workers.dev">
+        <img src="./assets/operacao-rasante.jpg" alt="Operação Rasante" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/operacao-rasante">Operação Rasante</a></strong> · <a href="https://operacao-rasante.pachinko-defense.workers.dev">Play</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://breakout-arcade.pachinko-defense.workers.dev">
+        <img src="./assets/breakout-arcade.jpg" alt="Breakout Arcade" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/breakout-arcade">Breakout Arcade</a></strong> · <a href="https://breakout-arcade.pachinko-defense.workers.dev">Play</a>
+    </td>
+  </tr>
+</table>
+
 ## Featured projects
 
 - **[Fabio Labs — Indie Games](https://fabio-games-portfolio.pachinko-defense.workers.dev)** — My games portfolio with playable web builds and prototypes
-- **[Hardwood Coach](https://github.com/FabioFerreira84/hardwood-coach)** — Bilingual (`PT-BR` / `EN`) basketball GM & coaching simulation with a possession-by-possession 4-quarter engine · [Live Demo](https://hardwood-coach.pachinko-defense.workers.dev)
 - **[LegalProcess Monitor](https://github.com/FabioFerreira84/legal-process-monitor)** — Legal process monitoring platform built with .NET 9, Angular 21, MongoDB, and Polly · [Live Demo](https://fabioferreira84.github.io/legal-process-monitor/)
-- **[Professor FC](https://github.com/FabioFerreira84/professor-fc)** — Football management game built with React 19, TypeScript, Vite, and Vitest · [Live Demo](https://professor-fc.pages.dev) · [itch.io](https://fabioferreira84.itch.io/professor-fc)
-- **[Operação Rasante](https://github.com/FabioFerreira84/operacao-rasante)** — Retro River-Raid-inspired arcade shooter built with HTML5 Canvas and TypeScript · [Live Demo](https://operacao-rasante.pachinko-defense.workers.dev)
-- **[Breakout Arcade](https://github.com/FabioFerreira84/breakout-arcade)** — Modern arcade brick-breaker built with Phaser 3, TypeScript, and Vitest · [Live Demo](https://breakout-arcade.pachinko-defense.workers.dev)
 - **[Operação NAV 60](https://github.com/FabioFerreira84/operacao-nav-60)** — Study roadmap and 300 original questions for the NAV Brasil 2026 exam · [Live Demo](https://fabioferreira84.github.io/operacao-nav-60/)
 
 ## Get in touch
@@ -49,14 +82,47 @@ Minhas áreas de foco atuais são **arquitetura full-stack, engenharia de jogos 
 
 **Infra & Testes:** Cloudflare Workers, GitHub Pages, Vitest
 
-## Projetos em destaque
+## Jogos jogáveis
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://hardwood-coach.pachinko-defense.workers.dev">
+        <img src="./assets/hardwood-coach.jpg" alt="Hardwood Coach" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/hardwood-coach">Hardwood Coach</a></strong> · <a href="https://hardwood-coach.pachinko-defense.workers.dev">Jogar</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://professor-fc.pages.dev">
+        <img src="./assets/professor-fc.jpg" alt="Professor FC" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/professor-fc">Professor FC</a></strong> · <a href="https://professor-fc.pages.dev">Jogar</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://operacao-rasante.pachinko-defense.workers.dev">
+        <img src="./assets/operacao-rasante.jpg" alt="Operação Rasante" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/operacao-rasante">Operação Rasante</a></strong> · <a href="https://operacao-rasante.pachinko-defense.workers.dev">Jogar</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://breakout-arcade.pachinko-defense.workers.dev">
+        <img src="./assets/breakout-arcade.jpg" alt="Breakout Arcade" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/FabioFerreira84/breakout-arcade">Breakout Arcade</a></strong> · <a href="https://breakout-arcade.pachinko-defense.workers.dev">Jogar</a>
+    </td>
+  </tr>
+</table>
+
+## Outros projetos em destaque
 
 - **[Fabio Labs — Indie Games](https://fabio-games-portfolio.pachinko-defense.workers.dev)** — Meu portfólio de jogos com builds jogáveis no navegador e protótipos
-- **[Hardwood Coach](https://github.com/FabioFerreira84/hardwood-coach)** — Simulador bilíngue (`PT-BR` / `EN`) de GM e técnico de basquete com motor posse a posse de 4 quartos · [Demo ao vivo](https://hardwood-coach.pachinko-defense.workers.dev)
 - **[LegalProcess Monitor](https://github.com/FabioFerreira84/legal-process-monitor)** — Monitoramento de processos jurídicos com .NET 9, Angular 21, MongoDB e Polly · [Demo ao vivo](https://fabioferreira84.github.io/legal-process-monitor/)
-- **[Professor FC](https://github.com/FabioFerreira84/professor-fc)** — Jogo de gestão de futebol feito com React 19, TypeScript, Vite e Vitest · [Demo ao vivo](https://professor-fc.pages.dev) · [itch.io](https://fabioferreira84.itch.io/professor-fc)
-- **[Operação Rasante](https://github.com/FabioFerreira84/operacao-rasante)** — Arcade shooter retrô inspirado em River Raid feito com HTML5 Canvas e TypeScript · [Demo ao vivo](https://operacao-rasante.pachinko-defense.workers.dev)
-- **[Breakout Arcade](https://github.com/FabioFerreira84/breakout-arcade)** — Quebra-blocos arcade moderno feito com Phaser 3, TypeScript e Vitest · [Demo ao vivo](https://breakout-arcade.pachinko-defense.workers.dev)
 - **[Operação NAV 60](https://github.com/FabioFerreira84/operacao-nav-60)** — Plano de reta final e 300 questões autorais para o concurso NAV Brasil 2026 · [Demo ao vivo](https://fabioferreira84.github.io/operacao-nav-60/)
 
 ## Contato
