@@ -18,8 +18,9 @@ My current areas of focus are **full-stack architecture, game engineering, and p
 
 - **[LegalProcess Monitor](https://github.com/FabioFerreira84/legal-process-monitor)** — Legal process monitoring platform built with .NET 9, Angular 21, SQLite/MongoDB, and Polly · [Live Demo](https://fabioferreira84.github.io/legal-process-monitor/)
 - **Vertice** *(private repo)* — Personal financial intelligence PWA built with TypeScript, Supabase, and live BACEN data
-- **Iron Ledger** *(in development · private repo)* — Tactical extraction & economy game built with Next.js 15, React 19, and Supabase
-- **Vetor Astral** *(in development · private repo)* — Asynchronous space strategy SaaS built with a TypeScript monorepo (`game-core` + Vitest)
+- **Iron Ledger** *(private repo)* — Tactical extraction & economy MMO built with Next.js 15, React 19, and Supabase · [Live Demo](https://iron-ledger-delta-one.vercel.app)
+- **Protocolo Relíquia** *(in development · private repo)* — Noir occultist 1927 tactical squad MMO with 3×3 physics, sanity collapse, and ELO arena (Next.js 15 + Vitest)
+- **Vetor Astral** *(in development · private repo)* — Asynchronous space strategy SaaS built with a TypeScript monorepo (`game-core` + Fastify + 8 locales)
 - **Hieros Gamos — Maison V2** *(client project · private repo)* — Editorial atelier website built with static HTML/CSS/JS, Cloudflare Workers, and locked Decap CMS
 - **[Operação NAV 60](https://github.com/FabioFerreira84/operacao-nav-60)** — Study roadmap and 300 original questions for the NAV Brasil 2026 exam · [Live Demo](https://fabioferreira84.github.io/operacao-nav-60/)
 
@@ -56,12 +57,12 @@ Full catalog: **[Fabio Labs — Indie Games](https://fabio-games-portfolio.pachi
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://fabioferreira84.itch.io/protocolo-zero">
+      <a href="https://protocolo-zero.pachinko-defense.workers.dev">
         <img src="./assets/protocolo-zero.jpg" alt="Protocolo Zero" width="100%" />
       </a>
       <br />
-      <strong>Protocolo Zero</strong><br />
-      <a href="https://fabioferreira84.itch.io/protocolo-zero">itch.io</a>
+      <strong><a href="https://github.com/FabioFerreira84/protocolo-zero">Protocolo Zero</a></strong><br />
+      <a href="https://protocolo-zero.pachinko-defense.workers.dev">Play</a> · <a href="https://fabioferreira84.itch.io/protocolo-zero">itch.io</a>
     </td>
     <td align="center" width="33%">
       <a href="https://operacao-rasante.pachinko-defense.workers.dev">
@@ -111,8 +112,9 @@ Minhas áreas de foco atuais são **arquitetura full-stack, engenharia de jogos 
 
 - **[LegalProcess Monitor](https://github.com/FabioFerreira84/legal-process-monitor)** — Monitoramento de processos jurídicos com .NET 9, Angular 21, SQLite/MongoDB e Polly · [Demo ao vivo](https://fabioferreira84.github.io/legal-process-monitor/)
 - **Vertice** *(repo privado)* — PWA de inteligência financeira pessoal feito com TypeScript, Supabase e dados ao vivo do BACEN
-- **Iron Ledger** *(em desenvolvimento · repo privado)* — Jogo de extração tática e economia feito com Next.js 15, React 19 e Supabase
-- **Vetor Astral** *(em desenvolvimento · repo privado)* — SaaS de estratégia espacial assíncrona em monorepo TypeScript (`game-core` + Vitest)
+- **Iron Ledger** *(repo privado)* — MMO de extração tática e economia feito com Next.js 15, React 19 e Supabase · [Demo ao vivo](https://iron-ledger-delta-one.vercel.app)
+- **Protocolo Relíquia** *(em desenvolvimento · repo privado)* — MMO tático de esquadrão Noir Ocultista 1927 com física 3×3, colapso de sanidade e Arena ELO (Next.js 15 + Vitest)
+- **Vetor Astral** *(em desenvolvimento · repo privado)* — SaaS de estratégia espacial assíncrona em monorepo TypeScript (`game-core` + Fastify + 8 idiomas)
 - **Hieros Gamos — Maison V2** *(projeto de cliente · repo privado)* — Site editorial para ateliê em HTML/CSS/JS estático, Cloudflare Workers e Decap CMS travado
 - **[Operação NAV 60](https://github.com/FabioFerreira84/operacao-nav-60)** — Plano de reta final e 300 questões autorais para o concurso NAV Brasil 2026 · [Demo ao vivo](https://fabioferreira84.github.io/operacao-nav-60/)
 
@@ -149,12 +151,12 @@ Catálogo completo: **[Fabio Labs — Indie Games](https://fabio-games-portfolio
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://fabioferreira84.itch.io/protocolo-zero">
+      <a href="https://protocolo-zero.pachinko-defense.workers.dev">
         <img src="./assets/protocolo-zero.jpg" alt="Protocolo Zero" width="100%" />
       </a>
       <br />
-      <strong>Protocolo Zero</strong><br />
-      <a href="https://fabioferreira84.itch.io/protocolo-zero">itch.io</a>
+      <strong><a href="https://github.com/FabioFerreira84/protocolo-zero">Protocolo Zero</a></strong><br />
+      <a href="https://protocolo-zero.pachinko-defense.workers.dev">Jogar</a> · <a href="https://fabioferreira84.itch.io/protocolo-zero">itch.io</a>
     </td>
     <td align="center" width="33%">
       <a href="https://operacao-rasante.pachinko-defense.workers.dev">
